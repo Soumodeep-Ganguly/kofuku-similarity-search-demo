@@ -1,0 +1,44 @@
+Document Search System - Technical Documentation
+
+Overview
+
+This document describes the architecture and implementation of our document similarity search system. The system enables semantic search across large document collections using modern AI techniques.
+
+System Architecture
+
+The search system consists of two main components:
+1. Document Indexer - processes and indexes documents
+2. Search API - handles query processing and result retrieval
+
+Indexing Pipeline
+
+The indexing process follows these steps:
+1. Document ingestion from filesystem
+2. Text extraction and cleaning
+3. Keyword extraction using NLP techniques
+4. Vector embedding generation via OpenAI API
+5. Storage in MongoDB with metadata
+
+Search Algorithm
+
+When a user submits a query:
+1. Query text is converted to vector embedding
+2. Cosine similarity is calculated against all document embeddings
+3. Results are ranked by similarity score
+4. Top N results are returned with metadata
+
+Performance Considerations
+
+The system is designed to handle:
+- 10,000+ documents
+- Sub-second query response times
+- Concurrent indexing operations
+- Incremental updates without full reindexing
+
+API Endpoints
+
+Future versions may include:
+- REST API for web integration
+- WebSocket support for real-time updates
+- Batch query processing
+- Custom embedding models

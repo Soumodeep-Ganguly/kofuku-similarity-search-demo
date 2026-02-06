@@ -1,0 +1,36 @@
+{
+  "name": "document-similarity-search",
+  "version": "1.0.0",
+  "description": "Document similarity search system using LangChain + OpenRouter embeddings and MongoDB",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "index": "node indexer/index.js",
+    "search": "node search/index.js",
+    "test": "node test/test.js",
+    "test:cleanup": "node test/cleanup.js"
+  },
+  "keywords": [
+    "document-search",
+    "similarity",
+    "embeddings",
+    "mongodb",
+    "langchain",
+    "openrouter"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@langchain/core": "^1.1.19",
+    "@langchain/openai": "^1.2.4",
+    "commander": "^11.1.0",
+    "dotenv": "^16.4.5",
+    "mammoth": "^1.7.2",
+    "mongoose": "^8.5.1",
+    "openai": "^4.52.7",
+    "pdf-parse": "^1.1.1"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
